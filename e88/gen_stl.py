@@ -308,9 +308,9 @@ def fit_grid(X, Y, Z):
                      (-gw / 2 + 9 + k * 12.5 % (gw - 18), gl / 2 - 34 - 24 * (k * 12.5 // (gw - 18))), -1))
     # пробник отсека АКБ: сечение отсека, открытое с двух концов
     d = U(d, box(X, Y, Z, (g('batt_w') + 2 * 1.4, 30, g('batt_z') + g('batt_h')),
-                 (0, -14, t + (g('batt_z') + g('batt_h')) / 2)))
+                 (26, -21, t + (g('batt_z') + g('batt_h')) / 2)))
     d = D(d, box(X, Y, Z, (g('batt_w'), 34, g('batt_h')),
-                 (0, -14, t + g('batt_z') + g('batt_h') / 2)))
+                 (26, -21, t + g('batt_z') + g('batt_h') / 2)))
     return d
 
 # ---------- сетка + marching cubes ----------
